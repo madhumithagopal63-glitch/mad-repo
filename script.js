@@ -6,8 +6,8 @@ const services = [
     },
     {
         name: "Payments API",
-        status: "Degraded",
-        update: "Payment processing is experiencing delays."
+        status: "Operational",
+        update: "Payment confirmations are back to normal."
     },
     {
         name: "Notification Service",
